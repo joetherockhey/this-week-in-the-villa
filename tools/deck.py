@@ -11,9 +11,10 @@ SITE = "https://joetherockhey.github.io/this-week-in-the-villa"
 TEMPLATE = "1rvdR3fjF2m_mhh2mmFXs_AuJB1XRXVV-R7u6RrdSg8I"  # 'This Week in the Villa (template)' in Joe's Drive; tools/deck_template.py drew it
 PILL = {"Rising": ("3A2C7A", "FBF8FF"), "Peaking": ("6D45D1", "FBF8FF"), "Steady": ("ECE5FA", "211847"), "Past peak": ("DDD3F2", "5F5885")}
 TERRA, POOL, MUTE, INK = "6D45D1", "3A2C7A", "5F5885", "211847"
-LIMITS = {"theme": 70, "glance_title": 75, "glance_note": 230, "story_title": 70, "story_bullets": 360, "lang_title": 50, "peak_title": 62,
+# peak_title and tbl3 sit on slides whose title box holds one line of about 50 chars
+LIMITS = {"theme": 70, "glance_title": 75, "glance_note": 230, "story_title": 70, "story_bullets": 360, "lang_title": 50, "peak_title": 50,
           "case_title": 75, "brand_title": 75, "brand_num": 6, "brand_label": 90, "brand_use": 165, "brand_risk": 165,
-          "src": 130, "tbl1": 62, "tbl2": 62, "tbl3": 62, "head": 48, "text": 150, "when": 12, "what": 85, "name": 36, "audio": 50, "ctx": 70, "label": 30}
+          "src": 130, "tbl1": 62, "tbl2": 62, "tbl3": 50, "head": 48, "text": 150, "when": 12, "what": 85, "name": 36, "audio": 50, "ctx": 70, "label": 30}
 
 
 def rgb(h): return {"red": round(int(h[:2], 16) / 255, 3), "green": round(int(h[2:4], 16) / 255, 3), "blue": round(int(h[4:], 16) / 255, 3)}
