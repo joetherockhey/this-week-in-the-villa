@@ -1,0 +1,94 @@
+{
+  "theme": "Then and now takes over, and Ba Ba Ba nears a million",
+  "src": "Source: TikTok and Instagram sound pages, Later, NewEngen, Postdom and SocialPilot, checked 11 Nov 2026.",
+  "glance_title": "Ba Ba Ba grew 37% in six days, and seven new trends joined",
+  "glance": [
+    [26, "trends on the list"],
+    [7, "new since 2 Nov"],
+    [7, "rising this week"],
+    [5, "tied to a date"]
+  ],
+  "glance_note": "All 19 trends from last week stayed on. Three slowed to past peak: Someone's gotta hold it down, the Netflix documentary and Listening ears. Ba Ba Ba went from 714.6K to 981.1K TikTok videos.",
+  "story_title": "Before and after is the format of the week",
+  "story_trend": "Take it back to the beginning",
+  "story_bullets": [
+    "Take it back to the beginning reached 807.8K TikTok videos: an old clip, then today",
+    "Pink Floyd's Time sits under 447K reels of the same pose, years apart",
+    "GRWM loading and The Process show every step from start to finish",
+    "Any business with old photos has a post ready: the first day, then now"
+  ],
+  "moments": [
+    {
+      "head": "Olivia Rodrigo released a Christmas song",
+      "text": "Take Me Home (4 Christmas) came out on 6 Nov in Australia. It has 26K TikTok videos across two sounds in six days.",
+      "trend": "Take Me Home (4 Christmas)"
+    },
+    {
+      "head": "Dame Hombro grew 38% in a week",
+      "text": "The shoulder bounce went from 293.9K to 406.3K TikTok videos between 5 and 11 Nov.",
+      "trend": "Dame Hombro shoulder bounce"
+    },
+    {
+      "head": "Ashe took Stop the Wedding to late-night TV",
+      "text": "Her Tonight Show performance went up on 6 Nov. The sound has 316.7K videos, and its top wedding clip has 69.2M views.",
+      "trend": "Stop the wedding"
+    },
+    {
+      "head": "Tate McRae's Housewife split in two",
+      "text": "The TikTok POV grew 21% to 606.8K videos, and an 'I just wanna' version reached 326K Instagram reels.",
+      "trend": "Housewife POV"
+    }
+  ],
+  "tbl1": "Six trends top 600K videos, led by Ba Ba Ba at 981K",
+  "tbl2": "Dame Hombro and Time are the climbers in the next six",
+  "tbl3": "Five Christmas sounds, and Olivia Rodrigo's is the newest",
+  "rows": {
+    "Ba Ba Ba dance": {"audio": "prodshyp mash-up", "ctx": "Easy duo dance under a 'how long have you been friends?' caption"},
+    "Take it back to the beginning": {"audio": "Original sound, user19384491", "ctx": "An old photo or clip of the start, then where things are today"},
+    "Vlog timestamps": {"audio": "Pump It, Black Eyed Peas", "ctx": "Clips of a day or job, each labelled with a time or step"},
+    "Someone's gotta hold it down": {"audio": "Ain't In LA, ADÉLA", "ctx": "The place that keeps running while everyone else is away"},
+    "Small text zoom": {"audio": "Drop It Like It's Hot x Stayin' Alive", "ctx": "Camera zooms into a tiny encouraging line of text"},
+    "Housewife POV": {"audio": "Housewife, Tate McRae", "ctx": "POV line about an ordinary day, then a strut to the chorus"},
+    "Preparing for my Netflix documentary": {"name": "My Netflix documentary", "audio": "On a Mission, Duomo", "ctx": "Mime a lapel mic and frame a petty event as a documentary"},
+    "Time: then and now": {"audio": "Time, Pink Floyd", "ctx": "The same pose, place or skill, years apart"},
+    "Not every angel walks the runway": {"audio": "Angel Of My Dreams, JADE", "ctx": "You at your desk or commute, walking like an angel anyway"},
+    "Dame Hombro shoulder bounce": {"audio": "Dame Hombro", "ctx": "Shoulder bounce to camera, sometimes with a label to pick a side"},
+    "Money can't buy happiness, but...": {"audio": "Original audio, eresdigna", "ctx": "The caption sets it up, then a clip of what makes you happy"},
+    "Upside Down hand transition": {"audio": "Upside Down, Diana Ross", "ctx": "Mouth the lyric, hit the gesture, cut to the reveal"},
+    "I just wanna (Housewife)": {"audio": "Housewife, Tate McRae", "ctx": "B-roll of the life you want, with what you'd spend it on"},
+    "Stop the wedding": {"audio": "Stop The Wedding!, Ashe", "ctx": "Wedding clips that cut to the funny or awkward moment"},
+    "Blue Moon how-to": {"audio": "Blue Moon, Zara Larsson", "ctx": "A short tutorial with each step written on screen"},
+    "Listening ears": {"audio": "Original sound, vivi", "ctx": "Mime switching on your ears when a favourite word comes up"},
+    "Pray For Me slow-mo entrance": {"audio": "Pray For Me (slowed), lesgetitrell", "ctx": "Friends enter the frame one at a time in slow motion"},
+    "The Process (process to result)": {"name": "The Process", "audio": "Original audio, its_drfarah", "ctx": "Tools and steps behind something, ending on the result"},
+    "Beautiful people are busy": {"audio": "original sound, ugc.drake", "ctx": "Lip-sync the line, then walk away from the camera"},
+    "Toggle on": {"audio": "Original audio, sviola_handmade", "ctx": "Flip an ON switch and the news appears"},
+    "GRWM loading 0% to 100%": {"audio": "original sound, saff", "ctx": "A get-ready-with-me that loads from 0% to 100%"},
+    "All I Want for Christmas Is You, the November 1 switch": {"name": "The November 1 switch", "audio": "All I Want for Christmas Is You", "ctx": "Marks the move from Halloween to Christmas. Runs to 25 Dec"},
+    "November Rain": {"audio": "November Rain, Guns N' Roses", "ctx": "Moody clips and 90s memory montages. Runs to 30 Nov"},
+    "Santa Tell Me countdown": {"audio": "Santa Tell Me, Ariana Grande", "ctx": "Countdown clips, gift ideas and unboxings. Runs to 25 Dec"},
+    "Underneath the Tree reveals": {"audio": "Underneath the Tree, Kelly Clarkson", "ctx": "Tree reveals and decor going up. Runs to 25 Dec"},
+    "Take Me Home (4 Christmas)": {"audio": "Take Me Home (4 Christmas), Olivia Rodrigo", "ctx": "'New favourite Christmas song' reactions and edits. Runs to 25 Dec"}
+  },
+  "lang_title": "Maxxing is the only word still climbing",
+  "case_title": "How a DJ mash-up became everyone's duo dance",
+  "case_trend": "Ba Ba Ba dance",
+  "case_steps": [
+    ["20 Sep 2026", "DJ @iproducedit posts the 'ba ba ba' mash-up"],
+    ["27 Oct 2026", "A dad and daughter post 'How long have you been friends?'. It now has 27.2M views"],
+    ["4 Nov 2026", "Newer versions keep landing, one with 5.1M views"],
+    ["11 Nov 2026", "981.1K videos on the sound, up 37% from 714.6K on 5 Nov"]
+  ],
+  "brand_title": "Any two staff can do this dance, if the audio is cleared",
+  "brand_num": "981K",
+  "brand_label": "TikTok videos on the sound by 11 Nov, up from 714.6K on 5 Nov",
+  "brand_use": "Pair two long-serving staff, or a founder and their parent, under 'How long have you worked together?' and let them do the steps badly.",
+  "brand_risk": "The mash-up samples a track called She Twerkin, so hear the full clip first. It is built from commercial music, so business accounts may not get it.",
+  "peak_title": "Nine of 26 trends are peaking, and seven are still climbing",
+  "story_trends": [
+    "Take it back to the beginning",
+    "Time: then and now",
+    "GRWM loading 0% to 100%",
+    "The Process (process to result)"
+  ]
+}
