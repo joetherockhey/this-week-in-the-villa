@@ -38,6 +38,10 @@ def sub(token, text, page=None):
     return r
 
 
+def sub_plain(old, new, page):
+    return {"replaceAllText": {"containsText": {"text": old, "matchCase": True}, "replaceText": new, "pageObjectIds": [page]}}
+
+
 def pic(token, url, page=None):
     r = {"replaceAllShapesWithImage": {"containsText": {"text": "{{%s}}" % token}, "imageUrl": url, "imageReplaceMethod": "CENTER_CROP"}}
     if page: r["replaceAllShapesWithImage"]["pageObjectIds"] = [page]
@@ -121,6 +125,7 @@ def requests(monday):
     e = datetime.date.fromisoformat(wd["through"])
     r.append(sub("lang_note", f"Lookups on English Wiktionary over 7 days. Change compares the 14 days to {e.day} {e:%b} with the 14 before. Lookups show curiosity, not a count of use."))
     r.append(link("en_ll", f"{SITE}/archive/{monday}/", "F7C9DC"))
+    r += [sub_plain("Back next", "See you", "v_end"), sub_plain("Wednesday", "next week", "v_end")]  # the template still says Back next Wednesday
     return r
 
 

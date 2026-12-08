@@ -164,7 +164,7 @@ def b2():
         r += box("v_play", oid + "h", x, 2.05, 2.8, .35, head, 10, MONO)
         r += box("v_play", oid + "t", x, 2.4, 2.8, 2.6, "{{%s}}" % tok, 13)
     r += slide("v_end", POOL) + arch("v_end", "en_o", 6.6, 1.3, 2.8, TERRA) + arch("v_end", "en_i", 7.2, 1.9, 1.6, AQUA)
-    r += box("v_end", "en_tt", .4, 1.5, 6, 1.8, "Back next\nWednesday", 50, HEAD, True, PLASTER)
+    r += box("v_end", "en_tt", .4, 1.5, 6, 1.8, "See you\nnext week", 50, HEAD, True, PLASTER)
     r += box("v_end", "en_ll", .4, 3.6, 6, .4, "Full report, every example and source", 14, color=SUN)
     return r
 
