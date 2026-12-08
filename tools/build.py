@@ -76,7 +76,7 @@ def card(i, t):
 <article class="trend" id="t{i}">
   {img}
   <div class="body">
-    <p class="meta"><span class="rk">{i}</span>{st(t["status"])}<span>{when}</span><span>{e(" + ".join(t["platforms"]))}</span></p>
+    <p class="meta"><span class="rk">{i}</span>{st(t["status"])}{new(t)}<span>{when}</span><span>{e(" + ".join(t["platforms"]))}</span></p>
     <h3>{e(t["name"])}</h3>
     <p class="what">{e(t["what"])}</p>
     <dl>
@@ -107,6 +107,11 @@ def st(status):
     return f'<span class="st {STATUS.get(status, "flat")}"><i></i>{e(status)}</span>'
 
 
+def new(t):
+    """A 'New' tag for trends first listed this week."""
+    return '<span class="new">New</span>' if hist[t["name"]][0][0] == monday else ""
+
+
 def pct(c):
     return f"{c:+.0%}".replace("-", "\u2212")
 
@@ -127,7 +132,7 @@ def list_row(i, t):
     """Date-bound counts run across every year the sound has been around, so they carry their end date instead of 'videos'."""
     n = short(t.get("usage_n")) or "n/a"
     n = f"{n} videos" if t["longevity"] == "evergreen" else f"{n}, to {ends(t)}"
-    return (f'<a class="a-row" href="#t{i}"><div class="th">{cover(i)}</div><span class="rk">{i}</span><div><h4>{e(label(t))}</h4><small>{e(deck["rows"][t["name"]]["ctx"])}</small></div>'
+    return (f'<a class="a-row" href="#t{i}"><div class="th">{cover(i)}</div><span class="rk">{i}</span><div><h4>{e(label(t))}{new(t)}</h4><small>{e(deck["rows"][t["name"]]["ctx"])}</small></div>'
             f'<div class="r">{st(t["status"])}<span class="num">{e(n)}</span></div></a>')
 
 
@@ -170,7 +175,7 @@ def moment(m):
 
 def five(i, t):
     return (f'<li><a href="#t{i}"><span class="pic">{cover(i)}</span><h3><span>{i}</span>{e(label(t))}</h3>'
-            f'<div class="meta">{st(t["status"])}<span class="num">{short(t.get("usage_n"))} videos</span></div></a></li>')
+            f'<div class="meta">{st(t["status"])}{new(t)}<span class="num">{short(t.get("usage_n"))} videos</span></div></a></li>')
 
 
 lead_i, lead = ever[0]
@@ -202,7 +207,7 @@ page = f"""<!doctype html>
  <div class="a-fgrid"><ul class="a-facts">{"".join(f"<li>{e(b)}</li>" for b in deck["story_bullets"])}</ul><ul class="a-arcade">{"".join(arcade(n) for n in deck["story_trends"])}</ul></div></div></section>
 <section class="a-moments"><div class="wrap"><h2>Also this week</h2>{"".join(moment(m) for m in deck["moments"])}</div></section>
 <section class="a-list"><div class="wrap"><h2>The list</h2><p>{len(trends)} TikTok and Reels trends, ranked by how many videos use them. Trends that work any week come first.</p>
- <div class="a-one"><a class="pic" href="#t{lead_i}">{cover(lead_i)}</a><div><div class="rk">{lead_i}</div><h3>{e(label(lead))}</h3><div class="meta">{st(lead["status"])}<span class="num">{short(lead.get("usage_n"))} videos</span></div><p class="tx">{e(lead["what"])}</p><p class="tx"><b>Brand idea:</b> {e(lead["brand_use"])}</p></div></div>
+ <div class="a-one"><a class="pic" href="#t{lead_i}">{cover(lead_i)}</a><div><div class="rk">{lead_i}</div><h3>{e(label(lead))}</h3><div class="meta">{st(lead["status"])}{new(lead)}<span class="num">{short(lead.get("usage_n"))} videos</span></div><p class="tx">{e(lead["what"])}</p><p class="tx"><b>Brand idea:</b> {e(lead["brand_use"])}</p></div></div>
  <ul class="a-five">{"".join(five(i, t) for i, t in ever[1:5])}</ul>
  <div class="a-rows">{"".join(list_row(i, t) for i, t in ever[5:])}</div>
  {dated}
