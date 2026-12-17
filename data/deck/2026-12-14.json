@@ -1,6 +1,6 @@
 {
   "theme": "My Moon My Man joins at number two, and Dear Santa keeps climbing",
-  "src": "Source: TikTok and Instagram sound pages, Later, New Engen, SocialPilot and Virlo, checked 17 Dec 2026.",
+  "src": "Source: sound pages, Later, New Engen, SocialPilot and Virlo, checked 17 Dec 2026.",
   "glance_title": "Ten new trends joined, led by My Moon My Man at 1.4M videos",
   "glance": [
     [
@@ -90,7 +90,8 @@
     },
     "Not every angel walks the runway": {
       "audio": "Angel Of My Dreams, JADE",
-      "ctx": "You at your desk or commute, walking like an angel anyway"
+      "ctx": "You at your desk or commute, walking like an angel anyway",
+      "name": "Not every angel"
     },
     "Dame Hombro shoulder bounce": {
       "audio": "Dame Hombro",
@@ -98,7 +99,8 @@
     },
     "Money can't buy happiness, but...": {
       "audio": "Original audio, eresdigna",
-      "ctx": "The caption sets it up, then a clip of what makes you happy"
+      "ctx": "The caption sets it up, then a clip of what makes you happy",
+      "name": "Money can't buy happiness"
     },
     "Upside Down hand transition": {
       "audio": "Upside Down, Diana Ross",
@@ -164,7 +166,7 @@
       "ctx": "The lyric runs off your photo and lands on your person in the next"
     },
     "DOD duo dance": {
-      "audio": "DOD, JT (glckinthelouie_ upload)",
+      "audio": "DOD, JT",
       "ctx": "Two friends do a short, confident routine to camera"
     },
     "In this town, nobody is locked in except me": {
@@ -202,7 +204,7 @@
       "ctx": "Cosy baking and decorating clips. Runs to 25 Dec"
     }
   },
-  "lang_title": "Rizz fell back, and only Glazing is climbing",
+  "lang_title": "Glazing rose 22%, the biggest jump this week",
   "case_title": "Avril Lavigne joined her own trend, and it's still rising",
   "case_trend": "I'm With You slow motion",
   "case_steps": [

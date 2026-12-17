@@ -105,7 +105,9 @@ def requests(monday):
     for st in PILL:
         k = st.split()[0].lower()
         names = [label(t) for t in trends if t["status"] == st]
-        r += [sub(f"{k}_n", str(len(names))), sub(f"{k}_list", "\n".join(names) or "None this week")]
+        n = len(names)
+        if n > 14: names = names[:13] + [f"and {n - 13} more on the site"]  # the column holds 14 lines
+        r += [sub(f"{k}_n", str(n)), sub(f"{k}_list", "\n".join(names) or "None this week")]
 
     for i, t in enumerate(seas[:6], 1):
         row = tea["rows"][t["name"]]
